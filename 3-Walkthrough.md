@@ -58,13 +58,7 @@ Thunderbird 140 sets card colors on each row state (hover, current, selected). A
 }
 ```
 
-The inset shadow draws the blue bar on the left edge. Unread mail is marked by a data attribute on the row, so the rule matches that:
-
-```css
-#threadTree tr[data-properties~="unread"] .subject {
-  color: var(--dyk-accent);
-}
-```
+The inset shadow draws the blue bar on the left edge. Unread mail needs no rule: Thunderbird already shows unread subjects bold and in the accent color, through `--new-subject-color` and `--unread-color` from section 2.
 
 ## Message header
 

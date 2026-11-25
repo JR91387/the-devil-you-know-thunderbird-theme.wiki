@@ -28,6 +28,14 @@ We planned to test a 140-based Betterbird. Its current release is based on 153 E
 
 The first dark accent, `#479EF5`, was too weak on the selected row. We changed it to `#62ABF5` and darkened the dark selected color to `#183450`. All checked text pairs now reach 4.5:1, and a test keeps it that way.
 
+## Check the default look before adding a rule
+
+Version 0.1.0 had rules to make unread mail bold and blue. Thunderbird already does that on 140, 159 and Betterbird, so 0.1.1 removed them.
+
+## Placeholder text needs the same contrast
+
+The dark placeholder color, `#8A8A8A`, reached only 4.2:1 because the contrast test didn't list it. 0.1.1 uses `#9A9A9A` and tests it.
+
 ## Themes can't ship fonts
 
 A theme package can't load font files. The font stack lists Segoe UI and Selawik and falls back to the system font.
