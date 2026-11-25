@@ -1,0 +1,1 @@
+Made by [Jerry Reinitz](https://jerryreinitz.com) · [Reinitz Industries](https://reinitzindustries.com) · [GitHub](https://github.com/JR91387) · [LinkedIn](https://www.linkedin.com/in/jerryreinitz/) · MIT License
