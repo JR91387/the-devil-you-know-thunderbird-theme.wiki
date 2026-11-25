@@ -4,9 +4,11 @@
 
 A crisp light look that feels like the office mail app you already know.
 
-<!-- TODO at first build: hero screenshot, images/hero.png -->
+![The theme in Thunderbird, light mode, with a message open](images/the-devil-you-know-thunderbird-theme-message-light-jerry-reinitz-software-engineer.png)
 
 This wiki is a short, high-level tour of how this Thunderbird theme is built, for anyone who wants to review it, learn from it or make their own. It's not a full course.
+
+It covers what a theme is made of, where the colors and fonts live, which rules change which part of the window, how to build and test it, and what we learned along the way. Every code snippet is taken from the real files in the repository.
 
 ## Pages
 
